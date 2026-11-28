@@ -4,7 +4,7 @@
 
 ### Updated for Valheim 1.0
 
-**Version 3.6.4**, built and Harmony-checked against Valheim 1.0.21.
+**Version 3.6.5**, built and Harmony-checked against Valheim 1.0.31.
 
 **Maintainer:** Paul Otto
 

@@ -3,6 +3,10 @@
 Versions 3.0.11 and below are AzuAutoStore's release history, kept below exactly as
 Azumatt wrote it.
 
+## 3.6.5
+
+- Rebuilt against Valheim 1.0.31. Every Harmony patch target still resolves in this build, and nothing else changed.
+
 ## 3.6.4
 
 - Rebuilt against Valheim 1.0.21. Every Harmony patch target still resolves in this build, and nothing else changed.
